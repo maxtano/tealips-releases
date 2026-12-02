@@ -8,13 +8,10 @@ Macs with Apple silicon (M1 or newer), macOS 13 or later. English for now. Free 
 
 ## The first time you open it
 
-This beta isn't notarized by Apple yet, so macOS asks once:
-
 1. Open `tealips.dmg` and drag tealips to Applications.
-2. Open tealips. macOS says it can't check it: click **Done**.
-3. Open **System Settings → Privacy & Security**, scroll down, and click **Open Anyway** next to tealips.
+2. Open tealips. macOS asks because it came from the internet: click **Open**.
 
-After that it opens like any app, and updates install themselves.
+tealips is signed with a Developer ID and notarized by Apple. After the first time it opens like any app, and updates install themselves.
 
 ## Check your download
 
